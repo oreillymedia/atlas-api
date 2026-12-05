@@ -17,8 +17,9 @@ Gem::Specification.new do |gem|
   gem.test_files    = gem.files.grep(%r{^(test|spec|features)/})
   gem.require_paths = ["lib"]
 
-  gem.add_dependency "faraday", "~> 2.14.0"
+  gem.add_dependency "faraday", "~> 2.14.3"
   gem.add_dependency "hashie", "~> 3.6.0"
+  gem.add_dependency "json", ">= 2.19.9"
   gem.add_development_dependency "rspec"
-  gem.add_development_dependency "webmock"
+  gem.add_development_dependency "webmock", "~> 3.20"
 end
